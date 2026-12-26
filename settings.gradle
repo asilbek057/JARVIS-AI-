@@ -1,4 +1,4 @@
-rootProject.name
+
 pluginManagement {
     repositories {
         google()
@@ -17,3 +17,4 @@ dependencyResolutionManagement {
 
 rootProject.name = 'JARVIS-AI'
 include ':app'
+rootProject.name
